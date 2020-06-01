@@ -18,4 +18,4 @@
 | IC-2200 | 9600 | ATX = ATXON, SPD = SPD96 |   
 | IC-U82 | 9600 | ATX = ATXON, SPD = SPD96 |   
 | IC-V82 | 9600 | ATX = ATXON, SPD = SPD96 |   
-| ID-1 | 19200 | DV DATA TX = AUTO, `Cannot use PC application` |   
+| ID-1 | 19200 | DV DATA TX = AUTO `Cannot use PC application` |   
