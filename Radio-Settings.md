@@ -9,7 +9,7 @@
 | ID-5100A | 9600 | `Using a Data Cable:` Function>Data Speed=9600, DV Set>DV Data TX=Auto |    
 | IC-7100A | 9600 | `Using a USB Cable:` GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF,  Connectors>USB2/DATA1Function>USB2 Function=DV Data, Connectors>USB2/Data1 Function>GPS Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600 |   
 | IC-7100A | 9600 | `Using a Data Cable:` GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF, Connectors>USB2/DATA1Function>Data1 Function=DV Data, Connectors>USB2/Data1 Function>GPS Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600 |   
-| IC-2820 | 9600 | DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF, UT123 must be installed |    
+| IC-2820 | 9600 | DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF `UT123 must be installed` |    
 | IC-92AD | 38400 | DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF |   
 | IC-91AD | 38400 | DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF |   
 | IC-80AD | 9600 | DATATX = AUTO, GPS-TX = OFF, GPS.ATX = OFF |   
@@ -18,4 +18,4 @@
 | IC-2200 | 9600 | ATX = ATXON, SPD = SPD96 |   
 | IC-U82 | 9600 | ATX = ATXON, SPD = SPD96 |   
 | IC-V82 | 9600 | ATX = ATXON, SPD = SPD96 |   
-| ID-1 | 19200 | DV DATA TX = AUTO, Cannot use PC application |   
+| ID-1 | 19200 | DV DATA TX = AUTO, `Cannot use PC application` |   
