@@ -26,12 +26,12 @@
 <tr><td>Radio</td><td>Rate</td><td>Radio settings required for D-RATS to function</td></tr>     
 <tr><td>IC-705</td><td>TBU</td><td>To Be Updated (TBU) Later</td></tr>    
 <tr><td>IC-9700</td><td>TBU</td><td>To Be Updated (TBU) Later</td></tr>    
-<tr><td>ID-4100</td><td>BU</td><td>To Be Updated (TBU) Later</td></tr>    
+<tr><td>ID-4100</td><td>TBU</td><td>To Be Updated (TBU) Later</td></tr>    
 <tr><td>ID-9100</td><td>TBU</td><td>To Be Updated (TBU) Later</td></tr>    
 <tr><td>ID-51 Plus (Slow Data)</td><td>9600</td><td>GPS>GPS SET>GPS Select>OFF, GPS>GPS TX Mode = OFF, GPS>GPS Auto TX = OFF, GPS>GPS Set>GPS Out = OFF, DV Set>DV Data TX = Auto, DV SET>DV Fast Data>Fast Data>OFF, Function>CI-V>CI-V (Data Jack)>OFF</td></tr>   
 <tr><td>ID-31A/51A (Standard Edition)</td><td>9600</td><td>GPS>GPS SET>GPS Select>OFF, GPS>GPS TX Mode = OFF, GPS>GPS Auto TX = OFF, GPS>GPS Set>GPS Out = OFF, DV Set>DV Data TX = Auto</td></tr>   
 <tr><td>ID-5100A</td><td>9600</td><td>`Using a Data Cable:` Function>Data Speed=9600, DV Set>DV Data TX=Auto</td></tr>    
-<tr><td>IC-7100A</td><td>9600</td><td>`Using a USB Cable:` GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF,  Connectors>USB2/DATA1Function>USB2 Function=DV Data, Connectors>USB2/Data1 Function>GPS Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600</td></tr>   
+<tr><td>IC-7100A</td><td>9600</td><td> <mark>Using a USB Cable:</mark> GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF,  Connectors>USB2/DATA1Function>USB2 Function=DV Data, Connectors>USB2/Data1 Function>GPS Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600</td></tr>   
 <tr><td>IC-7100A</td><td>9600</td><td>`Using a Data Cable:` GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF, Connectors>USB2/DATA1Function>Data1 Function=DV Data, Connectors>USB2/Data1 Function>GPS Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600</td></tr>   
 <tr><td>IC-2820</td><td>9600</td><td>DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF `UT123 must be installed`</td></tr>    
 <tr><td>IC-92AD</td><td>38400</td><td>DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF</td></tr>   
