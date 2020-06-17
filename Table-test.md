@@ -1,27 +1,45 @@
+#### D-Star Radio Settings for D-Rats using markdown tables    
+| Radio | Rate | Radio settings required for D-RATS to function  |     
+| --- | --- | --- |
+| IC-705 | TBU | To Be Updated (TBU) Later |    
+| IC-9700 | TBU | To Be Updated (TBU) Later |    
+| ID-4100 | TBU | To Be Updated (TBU) Later |    
+| ID-9100 | TBU | To Be Updated (TBU) Later |    
+| ID-51 Plus (Slow Data) | 9600 | GPS>GPS SET>GPS Select>OFF, GPS>GPS TX Mode = OFF, GPS>GPS Auto TX = OFF, GPS>GPS Set>GPS Out = OFF, DV Set>DV Data TX = Auto, DV SET>DV Fast Data>Fast Data>OFF, Function>CI-V>CI-V (Data Jack)>OFF |   
+| ID-31A/51A (Standard Edition) | 9600 | GPS>GPS SET>GPS Select>OFF, GPS>GPS TX Mode = OFF, GPS>GPS Auto TX = OFF, GPS>GPS Set>GPS Out = OFF, DV Set>DV Data TX = Auto |   
+| ID-5100A | 9600 | `Using a Data Cable:` Function>Data Speed=9600, DV Set>DV Data TX=Auto |    
+| IC-7100A | 9600 | `Using a USB Cable:` GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF,  Connectors>USB2/DATA1Function>USB2 Function=DV Data, Connectors>USB2/Data1 Function>GPS Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600 |   
+| IC-7100A | 9600 | `Using a Data Cable:` GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF, Connectors>USB2/DATA1Function>Data1 Function=DV Data, Connectors>USB2/Data1 Function>GPS Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600 |   
+| IC-2820 | 9600 | DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF `UT123 must be installed` |    
+| IC-92AD | 38400 | DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF |   
+| IC-91AD | 38400 | DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF |   
+| IC-80AD | 9600 | DATATX = AUTO, GPS-TX = OFF, GPS.ATX = OFF |   
+| ID-880H | 9600 | DATATX = AUTO, GPS-TX = OFF, GPS.ATX = OFF |   
+| ID-800H | 9600 | DVT = DVTAT, SPD = SPD96 |   
+| IC-2200 | 9600 | ATX = ATXON, SPD = SPD96 |   
+| IC-U82 | 9600 | ATX = ATXON, SPD = SPD96 |   
+| IC-V82 | 9600 | ATX = ATXON, SPD = SPD96 |   
+| ID-1 | 19200 | DV DATA TX = AUTO `Cannot use PC application` |   
+
+#### D-Star Radio Settings for D-Rats using markup tables    
 <table border=1>
-<tr><td>Mode</td><td>ASCII</td><td>Description</td></tr>
-<tr><td>Transmit</td><td>[Spacebar]</td><td>Space must be received at least every 500 milliseconds</td></tr>
-<tr><td>Receive Mode</td><td>[None]</td><td>If nothing is received or the transmit times out after 500 ms, unit goes into receive mode</td></tr>
-<tr><td>CTCSS In</td><td>A[tone];</td><td>Tone must be numerical ASCII with decimal point indicating CTCSS receive tone required to unsquelch. "0" disables mode.</td></tr>
-<tr><td>CTCSS Out</td><td>B[tone];</td><td>Tone must be numerical ASCII with decimal point indicating CTCSS transmit tone. "0" disables mode.</td></tr>
-<tr><td>CTCSS Enable</td><td>C[state];</td><td>Turns on CTCSS mode (analog tone) with 1, off with 0.</td></tr>
-<tr><td>CDCSS Enable</td><td>D[state];</td><td>Turns on CDCSS mode (digital tone) with 1, off with 0.</td></tr>
-<tr><td>Bandwidth</td><td>E[mode];</td><td>For 12.5KHz mode: 0, for 25KHz: 1</td></tr>
-<tr><td>Frequency</td><td>F[freq];</td><td>Set the frequency in KHz. If offset is disabled, this is the transmit frequency</td></tr>
-<tr><td>CDCSS In</td><td>G[code];</td><td>Code must be a valid CDCSS code</td></tr>
-<tr><Td>CDCSS Out</td><td>H[code];</td><td>Code must be a valid CDCSS code</td></tr>
-<tr><td>Print Config</td><td>I</td><td>Print out all configurations in comma delimited format.</td></tr>
-<tr><td>Power Level</td><td>P[level];</td><td>Set power amp level, 0 = lowest, 15 = highest</td></tr>
-<tr><td>Enable Offset</td><td>R[state];</td><td>1 turns on repeater offset mode, 0 turns off repeater offset mode</td></tr>
-<tr><td>Squelch</td><td>S[level];</td><td>Set the squelch level</td></tr>
-<tr><td>TX Offset</td><td>T[freq];</td><td>The absolute frequency of the repeater offset to transmit on in KHz</td></tr>
-<tr><td>Volume</td><td>V[level];</td><td>Set the volume level of the receiver</td></tr>
-<tr><td>Reset</td><td>X</td><td>Reset all settings to default</td></tr>
-<tr><td>Sleep</td><td>Z</td><td>Sleep radio                                                                                                                                  
-<tr><td>Filters</td><td>@[state];</td><td>Set bit to enable, clear bit to disable: 0 = pre/de-emphasis, 1 = high pass filter, 2 = low pass filter (default:  ascii 7, all enabled)</td></tr>
-<tr><td>Vox mode</td><td>$[state];</td><td>0 = vox off, >= 1 audio sensitivity. lower value more sensitive</td></tr>
-<tr><td>Mic Channel</td><td>*[state];</td><td>Set the voice channel. 0 = signal from mic or arduino, 1 = internal tone generator</td></tr>
-<tr><td>RSSI</td><td>?</td><td>Respond with the current receive level in - dBm (no sign provided on numerical response)</td></tr>
-<tr><td>Tone Gen</td><td>%[notes]</td><td>To send a tone, use the following format: Single tone: %1,[freq],[length]; Dual tone: %2,[freq],[freq],[length]; DTMF: %3,[key],[length];</td></tr>
-<tr><td>Voice Level</td><td>^</td><td>Respond with the current voice level (VSSI)</td></tr>
-</table>
+<tr><td>Radio</td><td>Rate</td><td>Radio settings required for D-RATS to function</td></tr>     
+<tr><td>IC-705</td><td>TBU</td><td>To Be Updated (TBU) Later</td></tr>    
+<tr><td>IC-9700</td><td>TBU</td><td>To Be Updated (TBU) Later</td></tr>    
+<tr><td>ID-4100</td><td>BU</td><td>To Be Updated (TBU) Later</td></tr>    
+<tr><td>ID-9100</td><td>TBU</td><td>To Be Updated (TBU) Later</td></tr>    
+<tr><td>ID-51 Plus (Slow Data)</td><td>9600</td><td>GPS>GPS SET>GPS Select>OFF, GPS>GPS TX Mode = OFF, GPS>GPS Auto TX = OFF, GPS>GPS Set>GPS Out = OFF, DV Set>DV Data TX = Auto, DV SET>DV Fast Data>Fast Data>OFF, Function>CI-V>CI-V (Data Jack)>OFF</td></tr>   
+<tr><td>ID-31A/51A (Standard Edition)</td><td>9600</td><td>GPS>GPS SET>GPS Select>OFF, GPS>GPS TX Mode = OFF, GPS>GPS Auto TX = OFF, GPS>GPS Set>GPS Out = OFF, DV Set>DV Data TX = Auto</td></tr>   
+<tr><td>ID-5100A</td><td>9600</td><td>`Using a Data Cable:` Function>Data Speed=9600, DV Set>DV Data TX=Auto</td></tr>    
+<tr><td>IC-7100A</td><td>9600</td><td>`Using a USB Cable:` GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF,  Connectors>USB2/DATA1Function>USB2 Function=DV Data, Connectors>USB2/Data1 Function>GPS Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600</td></tr>   
+<tr><td>IC-7100A</td><td>9600</td><td>`Using a Data Cable:` GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF, Connectors>USB2/DATA1Function>Data1 Function=DV Data, Connectors>USB2/Data1 Function>GPS Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600</td></tr>   
+<tr><td>IC-2820</td><td>9600</td><td>DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF `UT123 must be installed`</td></tr>    
+<tr><td>IC-92AD</td><td>38400</td><td>DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF</td></tr>   
+<tr><td>IC-91AD</td><td>38400</td><td>DV DATA TX = AUTO, GPS TX = DISABLED, GPS AUTO TX = OFF</td></tr>   
+<tr><td>IC-80AD</td><td>9600</td><td>DATATX = AUTO, GPS-TX = OFF, GPS.ATX = OFF</td></tr>   
+<tr><td>ID-880H</td><td>9600</td><td>DATATX = AUTO, GPS-TX = OFF, GPS.ATX = OFF</td></tr>   
+<tr><td>ID-800H</td><td>9600</td><td>DVT = DVTAT, SPD = SPD96</td></tr>   
+<tr><td>IC-2200</td><td>9600</td><td>ATX = ATXON, SPD = SPD96</td></tr>   
+<tr><td>IC-U82</td><td>9600</td><td>ATX = ATXON, SPD = SPD96</td></tr>   
+<tr><td>IC-V82</td><td>9600</td><td>ATX = ATXON, SPD = SPD96</td></tr>   
+<tr><td>ID-1</td><td>19200</td><td>DV DATA TX = AUTO `Cannot use PC application`</td></tr> 
